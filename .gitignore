@@ -1,0 +1,12 @@
+/.idea/
+##############################
+## AI Tools
+##############################
+/.beads/
+/.claude/
+/_bmad/
+/_bmad-output/
+.gitattributes
+AGENTS.md
+CLAUDE.md
+free-project.iml
